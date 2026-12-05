@@ -22,3 +22,23 @@ for category, amount in expenses.items():
     print(f"{category:<8} {amount:>8,}원")
 print("-" * 24)
 print(f"{'합계':<8} {calculate_total(expenses):>8,}원")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
